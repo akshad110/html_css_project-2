@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+
+display: flex;
+flex-direction: column;
+font-size: 1.3rem;
+background-color: #363535;
+
+}
+header{
+    width: 100%;
+    height: 13vh;
+    background-color:  #222;
+    color: #4003e6;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+padding: 15px;
+align-items: center;
+}
+
+header ul li {
+    list-style: none;
+    padding: 15px;
+}
+
+header ul li a{
+ text-decoration: none;
+ padding: 15px;
+}
+
+header ul{
+display: flex;
+
+
+
+}
+.nav-links{
+ margin: auto 0;
+}
+
+h1{
+transition: 3sec;
+animation: text-move 3sec ease-in;
+
+}
